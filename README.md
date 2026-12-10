@@ -26,7 +26,7 @@ stend-sources 1 <date in UTC>
 sig <signature>
 ```
 
-- Уровень 1 — источники, проверенные из России, их программа пробует первыми. Уровень 2 — большой общий список. Уровень 3 — запас. Уровни идут по порядку.
-- `w` — источник собран под белые списки операторов. Это влияет только на подписи в журнале программы.
-- Зеркала — другие адреса того же файла. Их пробуют, только если основной адрес не ответил.
-- Строки с `#` — комментарии.
+- Level 1 — verified sources from Russia; the program attempts these first. Level 2 — a large, general list. Level 3 — a backup list. The levels are processed in order.
+- `w` — a source compiled for operator whitelists. This only affects the labels shown in the program’s log.
+- Mirrors — alternative addresses for the same file. These are only tried if the primary address fails to respond.
+- Lines starting with `#` — comments.
